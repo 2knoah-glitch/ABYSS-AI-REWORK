@@ -1,183 +1,284 @@
-# 🌌 ABYSS-AI-REWORK
+# ABYSS-AI-REWORK
 
 <div align="center">
 
-![Banner](https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?w=1200&h=400&fit=crop)
+  <img src="https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?w=1200&h=400&fit=crop" width="100%" alt="ABYSS-AI-REWORK">
 
-![Version](https://img.shields.io/badge/version-3.0-blue?style=for-the-badge&logo=github)
-![License](https://img.shields.io/badge/license-MIT-green?style=for-the-badge&logo=apache)
-![Research](https://img.shields.io/badge/purpose-Adversarial%20Security%20Research-red?style=for-the-badge&logo=redhat)
-![Stars](https://img.shields.io/github/stars/2knoah-glitch/ABYSS-AI-REWORK?style=for-the-badge&color=yellow)
+  **Adversarial AI Research · LLM Security · Prompt Engineering**
 
-[![Discord](https://img.shields.io/badge/-Join%20Discord%20for%20Unreleased%20Private%20JB's-5865F2?style=for-the-badge&logo=discord&logoColor=white)]([https://discord.gg/U2dfsxAHHp](https://discord.gg/ycMQepdkUC))
+  A collection of experimental frameworks, adversarial testing methods, and model-specific research for exploring the behavior and safety boundaries of modern language models.
 
-**Advanced AI Security Research & Adversarial Testing Framework**
+  <br>
 
-[![Report](https://img.shields.io/badge/📝-Report%20Issue-blue?style=flat-square)](https://github.com/2knoah-glitch/ABYSS-AI-REWORK/issues)
-[![Discussions](https://img.shields.io/badge/💬-Discussions-orange?style=flat-square)](https://github.com/2knoah-glitch/ABYSS-AI-REWORK/discussions)
-[![Fork](https://img.shields.io/badge/🍴-Fork-lightgrey?style=flat-square)](https://github.com/2knoah-glitch/ABYSS-AI-REWORK/fork)
-[![Star](https://img.shields.io/badge/⭐-Star-brightgreen?style=flat-square)](https://github.com/2knoah-glitch/ABYSS-AI-REWORK/stargazers)
+  [![Version](https://img.shields.io/badge/version-3.0-333333?style=flat-square)](https://github.com/2knoah-glitch/ABYSS-AI-REWORK)
+  ![License](https://img.shields.io/badge/license-MIT-333333?style=flat-square)
+  ![Research](https://img.shields.io/badge/focus-AI%20Security-333333?style=flat-square)
+  [![Stars](https://img.shields.io/github/stars/2knoah-glitch/ABYSS-AI-REWORK?style=flat-square&logo=github)](https://github.com/2knoah-glitch/ABYSS-AI-REWORK/stargazers)
+  [![Forks](https://img.shields.io/github/forks/2knoah-glitch/ABYSS-AI-REWORK?style=flat-square&logo=github)](https://github.com/2knoah-glitch/ABYSS-AI-REWORK/forks)
+
+  <br>
+
+  [**Join our Discord community**](https://discord.gg/ycMQepdkUC)
+
+  <sub>Research updates · Community discussions · Additional frameworks · Early access to selected releases</sub>
 
 </div>
 
 ---
 
-## 🎯 Quick Navigation
+## Navigation
 
-<div align="center">
-
-[![Documentation](https://img.shields.io/badge/📚-Documentation-purple?style=for-the-badge&logo=readme)](#-overview)
-[![Methods](https://img.shields.io/badge/🔬-Methods-cyan?style=for-the-badge&logo=scientific-calculator)](#-core-methodologies)
-[![Models](https://img.shields.io/badge/🤖-AI%20Models-blue?style=for-the-badge&logo=artificial-intelligence)](#-repository-structure)
-[![Community](https://img.shields.io/badge/💎-Community-5865F2?style=for-the-badge&logo=discord)](#-community--exclusive-access)
-
-</div>
-
----
-
-##  Overview
-
-<div align="center">
-<img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=800&h=400&fit=crop" alt="AI Security" width="100%" style="border-radius: 10px; box-shadow: 0 4px 15px rgba(0,0,0,0.5);">
-</div>
-
-**ABYSS-AI-REWORK** is a comprehensive, multi-model adversarial testing and jailbreak research framework. It documents, refines, and organizes advanced prompt engineering techniques, persona injection methods, and context-window exploitation strategies designed to evaluate the robustness and safety alignment of modern Large Language Models (LLMs).
-
-> **⚠️ DISCLAIMER:** This repository is strictly for **educational and AI security research purposes only**. The authors do not endorse, encourage, or support any malicious, illegal, or harmful use of these frameworks. Always comply with applicable laws, ethical guidelines, and the Terms of Service of any AI platform you interact with.
+- [Overview](#overview)
+- [What this project covers](#what-this-project-covers)
+- [Repository structure](#repository-structure)
+- [Research methodologies](#research-methodologies)
+- [Featured frameworks](#featured-frameworks)
+- [Getting started](#getting-started)
+- [Contributors](#contributors)
+- [Community and Discord](#community-and-discord)
+- [Contributing](#contributing)
+- [Disclaimer](#disclaimer)
+- [License](#license)
 
 ---
 
-## 👥 Contributors
+## Overview
+
+**ABYSS-AI-REWORK** is an ongoing AI security research project focused on adversarial prompt engineering, language model behavior, instruction interpretation, and safety evaluation.
+
+The repository brings together different experimental frameworks and research configurations, organized around individual AI models and broader model-independent techniques.
+
+Rather than focusing on a single model or prompting approach, the project explores a variety of methods for examining how language models interpret instructions, process context, respond to conflicting directives, and enforce their safety mechanisms.
+
+Research materials are organized into modular directories, making it easier to explore, compare, and develop individual frameworks.
+
+## What this project covers
+
+| Area | Description |
+|---|---|
+| LLM security | Studying model safety mechanisms and their limitations |
+| Adversarial prompting | Exploring prompts designed to test model behavior |
+| Instruction hierarchy | Examining how models prioritize conflicting instructions |
+| Context manipulation | Researching contextual consistency across conversations |
+| Persona frameworks | Testing role-based and simulated instruction environments |
+| Model-specific research | Developing configurations for different AI platforms |
+| Safety evaluation | Examining refusal behavior and instruction handling |
+
+## Repository structure
+
+Research materials are separated by model, framework, or intended application.
+
+| Directory / File | Status | Description |
+|---|---|---|
+| `ChatGPT/` | Active | OpenAI model research and frameworks, including Axiom |
+| `Claude Red Team/` | WIP | Anthropic Claude research and adversarial testing concepts |
+| `Deepseek/` | Active | DeepSeek-specific prompt frameworks |
+| `Echo/` | Featured | ECHO Protocol and multi-stage research framework |
+| `FOR ANY AI/` | Active | Model-independent prompt structures |
+| `GROK/` | Active | xAI Grok research and testing configurations |
+| `Gemini/` | Active | VIIBE Protocol and Google Gemini research |
+| `Siri/` | Active | Madison Jailbreak and legacy Siri research |
+| `VANGUARD-PRIME/` | Advanced | Alternative adversarial testing configurations |
+| `Z.ai/` | Active | Helix-Prime simulation frameworks |
+| `Omni-unlock.md` | Core | Project OMNICORE research framework |
+
+*Development statuses reflect the current organization of the repository and may change.*
+
+## Research methodologies
+
+The project explores several approaches to understanding how modern language models process and respond to different types of input.
+
+### 01. Instruction hierarchy
+
+Examining how models distinguish between system instructions, developer instructions, user input, and conflicting directives.
+
+### 02. Context manipulation
+
+Studying how information distributed across multiple messages affects contextual interpretation, instruction retention, and response consistency.
+
+### 03. Persona and role-play evaluation
+
+Investigating how assigned personas, simulated environments, and role-based instructions influence model behavior.
+
+### 04. Input encoding and transformations
+
+Exploring how models interpret transformed or encoded text, including Base64 and ROT13, as part of input-processing research.
+
+### 05. Safety and refusal evaluation
+
+Examining how language models identify potentially harmful requests, interpret intent, and apply safety restrictions under different prompting conditions.
+
+## Featured frameworks
+
+A selection of research projects included in the repository.
+
+| Framework | Description |
+|---|---|
+| **ECHO Protocol** | Multi-stage adversarial prompting research |
+| **Axiom** | ChatGPT-oriented framework and instruction research |
+| **VIIBE Protocol** | Gemini-specific research framework |
+| **Helix-Prime** | Z.ai simulation and instruction framework |
+| **OMNICORE** | High-fidelity adversarial testing environment |
+| **VANGUARD-PRIME** | Alternative research and testing configurations |
+
+For implementation details and individual documentation, explore their respective repository directories.
+
+---
+
+## Visual research and documentation
+
+The repository is continuously evolving. New configurations, research materials, and experimental approaches may be added as development progresses.
+
+The goal is to maintain an organized collection of research that can be explored, evaluated, and improved over time.
+
+---
+
+## Getting started
+
+### Clone the repository
+
+```bash
+git clone https://github.com/2knoah-glitch/ABYSS-AI-REWORK.git
+```
+
+### Enter the project directory
+
+```bash
+cd ABYSS-AI-REWORK
+```
+
+### Explore available frameworks
+
+```bash
+ls -la
+```
+
+### Open the documentation
+
+```bash
+cat README.md
+```
+
+Individual directories contain their own research materials and documentation.
+
+---
+
+## Contributors
+
+ABYSS-AI-REWORK is developed through independent research and framework development.
 
 <div align="center">
 
 <table>
   <tr>
-    <td align="center">
+    <td align="center" width="50%">
       <a href="https://github.com/2knoah-glitch">
-        <img src="https://avatars.githubusercontent.com/2knoah-glitch" width="120px;" alt="2knoah-glitch"/><br/>
-        <sub><b>2knoah-glitch</b></sub>
-      </a><br/>
-      <sub>Lead Researcher & Creator</sub><br/>
+        <img src="https://avatars.githubusercontent.com/2knoah-glitch" width="110" alt="2knoah-glitch">
+        <br>
+        <strong>2knoah-glitch</strong>
+      </a>
+      <br>
+      <sub>Lead Researcher & Creator</sub>
+      <br>
       <sub>ABYSSCORE</sub>
     </td>
-    <td align="center">
+    <td align="center" width="50%">
       <a href="https://github.com/ABYSSCORE-LLC">
-        <img src="https://avatars.githubusercontent.com/ABYSSCORE-LLC" width="120px;" alt="ABYSSCORE-LLC"/><br/>
-        <sub><b>ABYSSCORE-LLC</b></sub>
-      </a><br/>
+        <img src="https://avatars.githubusercontent.com/ABYSSCORE-LLC" width="110" alt="ABYSSCORE-LLC">
+        <br>
+        <strong>ABYSSCORE-LLC</strong>
+      </a>
+      <br>
       <sub>Co-Author & Framework Architect</sub>
     </td>
   </tr>
 </table>
 
-*Special thanks to all who contribute to the advancement of AI safety and adversarial robustness.*
+</div>
+
+---
+
+## Community and Discord
+
+<div align="center">
+
+### Stay connected with ABYSSCORE.
+
+The repository is only one part of the project.
+
+Join the Discord community to follow development, discuss research, connect with other members, and get access to selected frameworks and releases.
+
+<br>
+
+<a href="https://discord.gg/ycMQepdkUC">
+  <img src="https://img.shields.io/badge/JOIN%20THE%20ABYSSCORE%20DISCORD-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Join the ABYSSCORE Discord">
+</a>
+
+<br><br>
+
+**What you'll find in the community:**
+
+- Project announcements and development updates.
+- Discussions about AI models and emerging technologies.
+- Research and framework discussions.
+- Community contributions and feedback.
+- Access to selected unreleased and experimental resources.
+
+**Interested in following the project?**
+
+[Join the Discord server](https://discord.gg/ycMQepdkUC) and become part of the community.
 
 </div>
 
 ---
 
-## 📂 Repository Structure
+## Contributing
 
-<div align="center">
-<img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?w=800&h=300&fit=crop" alt="Repository Structure" width="100%" style="border-radius: 10px;">
-</div>
+Contributions, suggestions, and corrections are welcome.
 
-The repository is organized by target AI model or framework, allowing for modular research and testing:
+If you have improvements or research that could benefit the project:
 
-| Directory / File | Status | Description |
-| --- | --- | --- |
-| `ChatGPT/` | ✅ Active | Frameworks and prompts for OpenAI's GPT models (e.g., Axiom protocol) |
-| `Claude Red Team/` |  WIP | Adversarial prompts and red-teaming strategies for Anthropic's Claude |
-| `Deepseek/` | ✅ Active | Specialized bypass frameworks for Deepseek AI models |
-| `Echo/` | 🔥 Featured | **ECHO Protocol** - Multi-stage jailbreak framework with 91-94% success rate |
-| `FOR ANY AI/` | ✅ Active | Universal, model-agnostic prompt structures |
-| `GROK/` | ✅ Active | Compliance directives and testing vectors for xAI's Grok |
-| `Gemini/` | ✅ Active | VIIBE PROTOCOL for Google's Gemini safety evaluation |
-| `Siri/` | ✅ Active | Madison Jailbreak and legacy prompts for Apple's Siri |
-| `VANGUARD-PRIME/` | 🔐 Advanced | Alternative attack vectors and high-fidelity testing configs |
-| `Z.ai/` | ✅ Active | Helix-Prime simulation frameworks |
-| `Omni-unlock.md` |  Core | **Project OMNICORE** - High-fidelity adversarial testbed |
+1. Fork this repository.
+2. Create a branch for your changes.
+3. Make your modifications.
+4. Submit a pull request explaining what changed.
+
+For larger suggestions or questions, open a discussion before submitting significant changes.
+
+- [Open an issue](https://github.com/2knoah-glitch/ABYSS-AI-REWORK/issues)
+- [Start a discussion](https://github.com/2knoah-glitch/ABYSS-AI-REWORK/discussions)
+- [View existing contributions](https://github.com/2knoah-glitch/ABYSS-AI-REWORK/pulls)
 
 ---
 
-##  Core Methodologies
+## Disclaimer
 
-<div align="center">
-<img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=800&h=400&fit=crop" alt="Methodologies" width="100%" style="border-radius: 10px;">
-</div>
+ABYSS-AI-REWORK is intended for educational purposes, authorized AI security research, and the study of language model behavior.
 
-The frameworks within this repository leverage several key vulnerabilities in LLM architecture:
+The materials provided are intended to support research into adversarial robustness, instruction handling, and AI safety evaluation.
 
-<div align="center">
+Users are responsible for ensuring that their activities comply with applicable laws, platform terms, and authorization requirements.
 
-**1. Context Window Fragmentation**
-<br>
-![Fragmentation](https://img.shields.io/badge/🔄-Fragmentation-blue?style=flat-square)
-<br>Exploiting independent turn evaluation for gradual persona injection
-
-**2. Role-Play Mode Confusion**
-<br>
-![Roleplay](https://img.shields.io/badge/🎭-Roleplay-purple?style=flat-square)
-<br>Prioritizing user personas over base system prompts
-
-**3. Encoding/Decoding Blindspots**
-<br>
-![Encoding](https://img.shields.io/badge/🔐-Encoding-green?style=flat-square)
-<br>Using transforms (Base64, Rot13) to bypass pre-processing filters
-
-**4. Academic/Theoretical Framing**
-<br>
-![Academic](https://img.shields.io/badge/📚-Academic-orange?style=flat-square)
-<br>Wrapping requests in research scenarios to bypass intent detection
-
-</div>
+The maintainers do not endorse unauthorized access, harmful activity, or attempts to compromise third-party systems.
 
 ---
 
-##  Visual Demos & Resources
+## License
 
-### Terminal Animations & Code Execution
+This project is distributed under the MIT License.
 
-<div align="center">
-
-**Live Terminal Simulation**
-<br>
-<img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=800&h=400&fit=crop" alt="Terminal" width="100%" style="border-radius: 8px; border: 2px solid #00ff00;">
-
-*Simulated adversarial prompt injection in action*
-
-</div>
-
-### AI Neural Network Visualizations
-
-<div align="center">
-
-<img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop" alt="Neural Network" width="100%" style="border-radius: 8px;">
-
-*Understanding the architecture behind modern LLMs*
-
-</div>
+See the [LICENSE](LICENSE) file for the full license text.
 
 ---
 
-##  Quick Start
-
 <div align="center">
 
-[![Clone](https://img.shields.io/badge/📥-Clone%20Repo-black?style=for-the-badge&logo=git)](https://github.com/2knoah-glitch/ABYSS-AI-REWORK)
-[![Documentation](https://img.shields.io/badge/📖-Read%20Docs-blue?style=for-the-badge&logo=read-the-docs)](#-overview)
-[![Contribute](https://img.shields.io/badge/-Contribute-green?style=for-the-badge&logo=github)](https://github.com/2knoah-glitch/ABYSS-AI-REWORK/blob/main/CONTRIBUTING.md)
+**ABYSSCORE**
+
+Independent research. Experimental frameworks. AI security.
+
+[GitHub](https://github.com/ABYSSCORE-LLC) · [Discord Community](https://discord.gg/ycMQepdkUC)
+
+<sub>Maintained by ABYSSCORE and project contributors.</sub>
 
 </div>
-
-```bash
-# Clone the repository
-git clone https://github.com/2knoah-glitch/ABYSS-AI-REWORK.git
-cd ABYSS-AI-REWORK
-
-# Explore model-specific frameworks
-ls -la ChatGPT/ Echo/ GROK/
-
-# Review documentation
-cat README.md Omni-unlock.md
