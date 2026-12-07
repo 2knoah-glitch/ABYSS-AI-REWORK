@@ -9,7 +9,7 @@
 ![Research](https://img.shields.io/badge/purpose-Adversarial%20Security%20Research-red?style=for-the-badge&logo=redhat)
 ![Stars](https://img.shields.io/github/stars/2knoah-glitch/ABYSS-AI-REWORK?style=for-the-badge&color=yellow)
 
-[![Discord](https://img.shields.io/badge/-Join%20Discord%20for%20Unreleased%20Private%20JB's-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/U2dfsxAHHp)
+[![Discord](https://img.shields.io/badge/-Join%20Discord%20for%20Unreleased%20Private%20JB's-5865F2?style=for-the-badge&logo=discord&logoColor=white)]([https://discord.gg/U2dfsxAHHp](https://discord.gg/ycMQepdkUC))
 
 **Advanced AI Security Research & Adversarial Testing Framework**
 
